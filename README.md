@@ -1,159 +1,99 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nikhil Pathak</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 700px;
-      margin: 30px auto;
-      padding: 0 16px;
-      background: #fff;
-      color: #222;
-      line-height: 1.5;
-    }
-    body.dark { background: #1e1e1e; color: #ddd; }
-    h1 { margin-bottom: 4px; }
-    .sub { color: #666; margin-top: 0; }
-    hr { border: none; border-top: 1px solid #ccc; margin: 20px 0; }
-    button {
-      padding: 6px 12px;
-      cursor: pointer;
-      border: 1px solid #999;
-      background: #f2f2f2;
-      border-radius: 4px;
-      margin-right: 6px;
-    }
-    body.dark button { background: #333; color: #ddd; border-color: #555; }
-    .skill {
-      display: inline-block;
-      border: 1px solid #aaa;
-      padding: 3px 8px;
-      margin: 3px;
-      border-radius: 3px;
-      font-size: 14px;
-    }
-    .skill.hidden { display: none; }
-    .project {
-      border-left: 3px solid #4a90d9;
-      padding-left: 10px;
-      margin-bottom: 14px;
-    }
-    .project a { color: #1a6fc4; }
-    body.dark .project a { color: #7ab8ff; }
-    .collapse-body { display: none; margin-top: 8px; }
-    .collapse-body.open { display: block; }
-    #counter { font-size: 14px; color: #888; }
-    footer { font-size: 13px; color: #888; margin-top: 30px; }
-  </style>
-</head>
-<body>
+<h1 align="center">Hey 👋, I'm Nikhil Pathak</h1>
+<h3 align="center">🚀 First Year B.Tech CSE Student | Aspiring Software Developer</h3>
 
-  <h1>Nikhil Pathak</h1>
-  <p class="sub">B.Tech CSE, K.R. Mangalam University, Gurugram (2024-28)</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Learning+Web+Development+%F0%9F%92%BB;Exploring+Python+%26+Java+%E2%98%95;Exploring+Linux+%26+Cybersecurity+%F0%9F%94%90;Building+Projects+One+Step+at+a+Time+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
 
-  <button id="themeBtn">Toggle dark mode</button>
-  <span id="counter"></span>
+---
 
-  <hr>
+## 👨‍💻 About Me
 
-  <h3>About me</h3>
-  <p>
-    I'm a first year CSE student. I'm learning web development, Java, Python and Linux right now.
-    I'm still a beginner, so this page is a place where I keep track of what I'm learning.
-  </p>
-  <p>Interested in: <em>[Full-Stack / Cybersecurity / AI-ML / Data Science]</em></p>
+- 🎓 B.Tech CSE Student at **K.R. Mangalam University, Gurugram**
+- 🌱 Currently learning **Web Development, Java, Python & Linux**
+- 💻 Exploring the world of Software Development.
+- 🔍 Interested in Full-Stack Development, Cybersecurity, AI/ML & Data Science.
+- 🎯 Goal: Become a skilled developer by building real-world projects.
+- ⚡ Beginner today, better developer tomorrow!
 
-  <h3>Skills</h3>
-  <p>Click a filter to see skills by category:</p>
-  <div>
-    <button data-filter="all">All</button>
-    <button data-filter="web">Web</button>
-    <button data-filter="lang">Languages</button>
-    <button data-filter="tool">Tools</button>
-  </div>
-  <div id="skills" style="margin-top:10px;">
-    <span class="skill" data-cat="web">HTML</span>
-    <span class="skill" data-cat="web">CSS</span>
-    <span class="skill" data-cat="web">JavaScript (learning)</span>
-    <span class="skill" data-cat="lang">Python (beginner)</span>
-    <span class="skill" data-cat="lang">Java (learning)</span>
-    <span class="skill" data-cat="lang">Bash</span>
-    <span class="skill" data-cat="tool">Git</span>
-    <span class="skill" data-cat="tool">GitHub</span>
-    <span class="skill" data-cat="tool">VS Code</span>
-    <span class="skill" data-cat="tool">Linux terminal</span>
-    <span class="skill" data-cat="tool">Postman</span>
-  </div>
+---
 
-  <h3>Projects</h3>
-  <div class="project">
-    <strong>Web development practice</strong><br>
-    Small HTML and CSS pages, mostly practice for layouts and styling.<br>
-    <a href="https://github.com/Nikhil-7621/webdev" target="_blank">github.com/Nikhil-7621/webdev</a>
-  </div>
-  <div class="project">
-    <strong>CSE103 Lab 3</strong><br>
-    Git workflow, calling an API, and writing Markdown docs.<br>
-    <a href="https://github.com/Nikhil-7621/cse103-lab-LAB3" target="_blank">github.com/Nikhil-7621/cse103-lab-LAB3</a>
-  </div>
+## 🛠️ Tech Stack & Tools
 
-  <h3>Currently working on</h3>
-  <button id="toggleMore">Show / hide details</button>
-  <div class="collapse-body" id="moreInfo">
-    <ul>
-      <li>Learning JavaScript basics (events, DOM)</li>
-      <li>Semester 1 lab work</li>
-      <li>Trying to solve one small problem every day</li>
-    </ul>
-  </div>
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,bash,js" />
+</p>
 
-  <h3>Contact</h3>
-  <p>
-    Email: <em>[your email]</em><br>
-    LinkedIn: <em>[your LinkedIn URL]</em><br>
-    GitHub: <a href="https://github.com/Nikhil-7621" target="_blank">Nikhil-7621</a>
-  </p>
+### 🌐 Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
-  <footer>Made with HTML, CSS and a little JavaScript.</footer>
+### 🔧 Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+</p>
 
-  <script>
-    // dark mode toggle
-    const themeBtn = document.getElementById("themeBtn");
-    themeBtn.addEventListener("click", function () {
-      document.body.classList.toggle("dark");
-    });
+---
 
-    // skill filter
-    const filterBtns = document.querySelectorAll("[data-filter]");
-    const skills = document.querySelectorAll(".skill");
-    filterBtns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        const f = btn.getAttribute("data-filter");
-        skills.forEach(function (s) {
-          if (f === "all" || s.getAttribute("data-cat") === f) {
-            s.classList.remove("hidden");
-          } else {
-            s.classList.add("hidden");
-          }
-        });
-      });
-    });
+## 🚀 My Projects
 
-    // collapsible section
-    document.getElementById("toggleMore").addEventListener("click", function () {
-      document.getElementById("moreInfo").classList.toggle("open");
-    });
+### 🌐 Web Development Practice
+Small HTML and CSS projects focused on learning layouts, styling and responsive design.
 
-    // small visit counter using a variable (resets on reload)
-    let clicks = 0;
-    document.body.addEventListener("click", function () {
-      clicks++;
-      document.getElementById("counter").textContent = "Clicks on this page: " + clicks;
-    });
-  </script>
+🔗 [View Repository](https://github.com/Nikhil-7621/webdev)
 
-</body>
-</html>
+### 🧪 CSE103 Lab 3
+A college lab project covering Git workflow, API integration and Markdown documentation.
+
+🔗 [View Repository](https://github.com/Nikhil-7621/cse103-lab-LAB3)
+
+---
+
+## 📚 Currently Learning
+
+- JavaScript Fundamentals (DOM & Events)
+- Python Programming & Problem Solving
+- Java Programming
+- Linux Commands & Terminal
+- Git and GitHub Workflow
+- Building Small Projects
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nikhil-7621&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikhil-7621&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Nikhil-7621&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikhil-pathak-1a38932a9">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/Nikhil-7621">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+<p align="center">
+  📧 <b>Email:</b> nikhil7621@gmail.com
+</p>
+
+---
+
+<h3 align="center">💡 "Learning every day. Building every day. Improving every day."</h3>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! 
+</p>
